@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner-drakkiosauro.png" alt="Drakkiosauro - Founder at LIRO" width="100%" />
+  <img src="assets/banner-v2.jpg" alt="Drakkiosauro - Founder at LIRO" width="100%" />
 
   <br /><br />
 
